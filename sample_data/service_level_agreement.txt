@@ -1,0 +1,28 @@
+QUILLHAVEN DESK SERVICE LEVEL AGREEMENT
+
+FICTIONAL SAMPLE DOCUMENT. Quillhaven Software is an invented company used only for this demo.
+
+1. UPTIME COMMITMENT
+
+Quillhaven commits to 99.9% monthly uptime for the Growth plan and 99.95% monthly uptime for the Scale plan. The Starter plan has no uptime commitment.
+
+2. SEVERITY LEVELS
+
+Severity 1 means the service is unavailable for all users.
+Severity 2 means a major feature is broken and there is no workaround.
+Severity 3 means a minor problem or a question.
+
+3. FIRST RESPONSE TIMES
+
+For severity 1, the first response target is 30 minutes on Scale and 4 hours on Growth.
+For severity 2, the first response target is 2 hours on Scale and 8 business hours on Growth.
+For severity 3, the first response target is 1 business day on Scale and 2 business days on Growth.
+Starter customers receive a first response within 3 business days for every severity.
+
+4. SERVICE CREDITS
+
+If monthly uptime falls below the commitment, the customer can claim a credit of 10% of the monthly fee. If uptime falls below 99.0%, the credit is 25% of the monthly fee. Claims must be sent to support within 30 days of the end of the affected month.
+
+5. PLANNED MAINTENANCE
+
+Planned maintenance takes place on Sundays between 02:00 and 05:00 Central European Time. Customers are notified by email at least 5 days before planned maintenance. Planned maintenance does not count as downtime.

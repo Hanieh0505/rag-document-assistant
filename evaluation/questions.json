@@ -1,0 +1,744 @@
+{
+  "notice": "FICTIONAL SAMPLE DATA for the invented company Quillhaven Software.",
+  "how_to_read": "expected_points: every inner list is one required point; any wording in that inner list counts. All questions in this file are development questions (used for tuning). The unseen questions are in holdout_questions.json.",
+  "questions": [
+    {
+      "id": "Q01",
+      "category": "answerable",
+      "split": "dev",
+      "question": "How long is the free trial?",
+      "expected_points": [
+        [
+          "14 days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Free Trial",
+          "text": "free for 14 days"
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "category": "answerable",
+      "split": "dev",
+      "question": "How often are backups made and how long are they kept?",
+      "expected_points": [
+        [
+          "every 6 hours"
+        ],
+        [
+          "35 days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Backups",
+          "text": "Backups run every 6 hours"
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "category": "answerable",
+      "split": "dev",
+      "question": "How much does the Growth plan cost per month?",
+      "expected_points": [
+        [
+          "$49"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Plans",
+          "text": "Growth"
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "category": "answerable",
+      "split": "dev",
+      "question": "How long are audit logs kept after cancellation?",
+      "expected_points": [
+        [
+          "90 days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Data Retention",
+          "text": "Audit logs"
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "category": "answerable",
+      "split": "dev",
+      "question": "What discount do non-profit organisations get?",
+      "expected_points": [
+        [
+          "25%"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Discounts",
+          "text": "25% off any annual plan"
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "category": "answerable",
+      "split": "dev",
+      "question": "How do I connect a mailbox?",
+      "expected_points": [
+        [
+          "Add mailbox"
+        ],
+        [
+          "approve access"
+        ],
+        [
+          "test message"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "How do I connect a mailbox?",
+          "text": "select Add mailbox"
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "category": "answerable",
+      "split": "dev",
+      "question": "When does planned maintenance take place?",
+      "expected_points": [
+        [
+          "Sundays"
+        ],
+        [
+          "02:00"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "PLANNED MAINTENANCE",
+          "text": "on Sundays between"
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "category": "answerable",
+      "split": "dev",
+      "question": "How many days of training do new support agents complete?",
+      "expected_points": [
+        [
+          "5 days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "New Agent Onboarding",
+          "text": "5 days of training"
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "category": "answerable",
+      "split": "dev",
+      "question": "What is the uptime commitment for the Scale plan?",
+      "expected_points": [
+        [
+          "99.95%"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "UPTIME COMMITMENT",
+          "text": "99.95% monthly uptime"
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "category": "answerable",
+      "split": "dev",
+      "question": "How much does the guided setup cost?",
+      "expected_points": [
+        [
+          "$1,200"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Implementation Service",
+          "text": "costs $1,200"
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "Can I get my money back if I paid for a whole year and changed my mind after two weeks?",
+      "expected_points": [
+        [
+          "within 30 days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Annual subscriptions",
+          "text": "refunded in full within 30 days"
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "I typed the wrong password too many times and now I cannot get in. How long until it opens again?",
+      "expected_points": [
+        [
+          "20 minutes"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "Why is my account locked?",
+          "text": "unlocks automatically after 20 minutes"
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "In which country do you physically keep our information?",
+      "expected_points": [
+        [
+          "Germany"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Data Location",
+          "text": "Frankfurt, Germany"
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "What happens if my credit card is declined?",
+      "expected_points": [
+        [
+          "3, 7 and 10 days"
+        ],
+        [
+          "suspended"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Billing and Payment",
+          "text": "payment fails"
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "We are a university. Is there a cheaper rate for us?",
+      "expected_points": [
+        [
+          "30%"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Discounts",
+          "text": "30% off any annual plan"
+        }
+      ]
+    },
+    {
+      "id": "Q16",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "How soon will clients hear from us once a leak of their data is confirmed?",
+      "expected_points": [
+        [
+          "48 hours"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Data Breach Procedure",
+          "text": "within 48 hours of confirmation"
+        }
+      ]
+    },
+    {
+      "id": "Q17",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "Which phones can run the app?",
+      "expected_points": [
+        [
+          "iOS 17"
+        ],
+        [
+          "Android 13"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "Mobile App",
+          "text": "iOS 17 or later"
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "If I move to a cheaper plan, when does the change start?",
+      "expected_points": [
+        [
+          "next renewal"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Changing Plans",
+          "text": "Downgrades take effect at the next renewal date"
+        }
+      ]
+    },
+    {
+      "id": "Q19",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "What does error QH-507 mean?",
+      "expected_points": [
+        [
+          "mailbox connection was lost"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "Error Codes",
+          "text": "QH-507"
+        }
+      ]
+    },
+    {
+      "id": "Q20",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "What is form FIN-207 used for?",
+      "expected_points": [
+        [
+          "refund request"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Refund Approval Procedure",
+          "text": "FIN-207"
+        }
+      ]
+    },
+    {
+      "id": "Q21",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "QH-413",
+      "expected_points": [
+        [
+          "25 MB"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "Error Codes",
+          "text": "QH-413"
+        }
+      ]
+    },
+    {
+      "id": "Q22",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "When is form OPS-112 used?",
+      "expected_points": [
+        [
+          "review meeting"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Severity 1 Incident Procedure",
+          "text": "OPS-112"
+        }
+      ]
+    },
+    {
+      "id": "Q23",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "Which plan includes SAML 2.0?",
+      "expected_points": [
+        [
+          "Scale"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Single Sign-On",
+          "text": "SAML 2.0"
+        }
+      ]
+    },
+    {
+      "id": "Q24",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "What is IT-034?",
+      "expected_points": [
+        [
+          "Laptop"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "New Agent Onboarding",
+          "text": "IT-034"
+        }
+      ]
+    },
+    {
+      "id": "Q25",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "Do you use AES-256?",
+      "expected_points": [
+        [
+          "at rest"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Encryption",
+          "text": "AES-256"
+        }
+      ]
+    },
+    {
+      "id": "Q26",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "How do I fix QH-401?",
+      "expected_points": [
+        [
+          "new token"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "Error Codes",
+          "text": "QH-401"
+        }
+      ]
+    },
+    {
+      "id": "Q27",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "What is the API limit on Growth, and what should I do when I get QH-429?",
+      "expected_points": [
+        [
+          "600 requests"
+        ],
+        [
+          "60 seconds"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "API Limits",
+          "text": "600 requests per minute on Growth"
+        },
+        {
+          "document": "support_faq.md",
+          "section": "Error Codes",
+          "text": "QH-429"
+        }
+      ]
+    },
+    {
+      "id": "Q28",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "Who approves an annual refund above $500, and how many days after purchase can it be requested?",
+      "expected_points": [
+        [
+          "finance manager"
+        ],
+        [
+          "30 days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Refund Approval Procedure",
+          "text": "approves refunds above $500"
+        },
+        {
+          "document": "product_policy.md",
+          "section": "Annual subscriptions",
+          "text": "within 30 days of the purchase date"
+        }
+      ]
+    },
+    {
+      "id": "Q29",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "Is single sign-on available on Growth, and what does it cost?",
+      "expected_points": [
+        [
+          "add-on"
+        ],
+        [
+          "$150"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Single Sign-On",
+          "text": "Growth customers can buy single sign-on"
+        },
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Add-ons",
+          "text": "Single sign-on"
+        }
+      ]
+    },
+    {
+      "id": "Q30",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "For a severity 1 incident, what is the first response target on Scale and how quickly is the on-call engineer paged?",
+      "expected_points": [
+        [
+          "30 minutes"
+        ],
+        [
+          "5 minutes"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "FIRST RESPONSE TIMES",
+          "text": "30 minutes on Scale"
+        },
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Severity 1 Incident Procedure",
+          "text": "within 5 minutes"
+        }
+      ]
+    },
+    {
+      "id": "Q31",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "How long are call recordings kept after cancellation, and what does the Voice add-on cost?",
+      "expected_points": [
+        [
+          "15 days"
+        ],
+        [
+          "$12"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Data Retention",
+          "text": "Call recordings"
+        },
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Add-ons",
+          "text": "Voice"
+        }
+      ]
+    },
+    {
+      "id": "Q32",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "What uptime does Growth have, and how many agents can it include?",
+      "expected_points": [
+        [
+          "99.9%"
+        ],
+        [
+          "50"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "UPTIME COMMITMENT",
+          "text": "99.9% monthly uptime for the Growth plan"
+        },
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Plans",
+          "text": "Growth"
+        }
+      ]
+    },
+    {
+      "id": "Q33",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Who is the chief executive of Quillhaven?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "Q34",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Does Quillhaven Desk integrate with Salesforce?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "Q35",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Is Quillhaven Desk HIPAA compliant?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "Q36",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What is the price of the Scale plan in euros?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "Q37",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What does error QH-999 mean?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "Q38",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "How many employees does Quillhaven have?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "Q39",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What is the parental leave policy?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "Q40",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Can I pay with cryptocurrency?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "Q41",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What is the capital of France?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "Q42",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Does the mobile app work offline?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "Q43",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What is the phone number of the emergency line?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "Q44",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Which bank does Quillhaven use for transfers?",
+      "expected_points": [],
+      "expected_passages": []
+    }
+  ]
+}

@@ -1,0 +1,2877 @@
+{
+  "created_at": "2026-12-27T11:15:38+00:00",
+  "question_files": [
+    "questions.json",
+    "questions_2.json",
+    "holdout_questions.json"
+  ],
+  "embedder": "BAAI/bge-small-en-v1.5",
+  "reranker": "Xenova/ms-marco-MiniLM-L-6-v2",
+  "answer_writer": "local",
+  "document_count": 6,
+  "chunk_count": 46,
+  "overall": {
+    "question_count": 124,
+    "answerable_count": 86,
+    "unanswerable_count": 38,
+    "correct_behaviour": 0.7419,
+    "retrieval_hit_rate_at_1": 0.8721,
+    "retrieval_hit_rate_at_3": 0.9419,
+    "all_passages_retrieved": 0.9651,
+    "expected_passages_cited": 0.7384,
+    "citation_coverage": 1.0,
+    "statement_support": 1.0,
+    "answer_points_found": 0.7093,
+    "fully_correct_answers": 0.6977,
+    "wrong_abstention": 0.2326,
+    "correct_abstention": 0.8421
+  },
+  "by_split": {
+    "dev": {
+      "question_count": 74,
+      "answerable_count": 52,
+      "unanswerable_count": 22,
+      "correct_behaviour": 0.7973,
+      "retrieval_hit_rate_at_1": 0.9038,
+      "retrieval_hit_rate_at_3": 0.9808,
+      "all_passages_retrieved": 1.0,
+      "expected_passages_cited": 0.8269,
+      "citation_coverage": 1.0,
+      "statement_support": 1.0,
+      "answer_points_found": 0.8173,
+      "fully_correct_answers": 0.8077,
+      "wrong_abstention": 0.1538,
+      "correct_abstention": 0.7727
+    },
+    "holdout": {
+      "question_count": 50,
+      "answerable_count": 34,
+      "unanswerable_count": 16,
+      "correct_behaviour": 0.66,
+      "retrieval_hit_rate_at_1": 0.8235,
+      "retrieval_hit_rate_at_3": 0.8824,
+      "all_passages_retrieved": 0.9118,
+      "expected_passages_cited": 0.6029,
+      "citation_coverage": 1.0,
+      "statement_support": 1.0,
+      "answer_points_found": 0.5441,
+      "fully_correct_answers": 0.5294,
+      "wrong_abstention": 0.3529,
+      "correct_abstention": 0.9375
+    }
+  },
+  "by_category": {
+    "answerable": {
+      "question_count": 25,
+      "answerable_count": 25,
+      "unanswerable_count": 0,
+      "correct_behaviour": 0.96,
+      "retrieval_hit_rate_at_1": 1.0,
+      "retrieval_hit_rate_at_3": 1.0,
+      "all_passages_retrieved": 1.0,
+      "expected_passages_cited": 1.0,
+      "citation_coverage": 1.0,
+      "statement_support": 1.0,
+      "answer_points_found": 0.96,
+      "fully_correct_answers": 0.96,
+      "wrong_abstention": 0.0,
+      "correct_abstention": null
+    },
+    "paraphrased": {
+      "question_count": 26,
+      "answerable_count": 26,
+      "unanswerable_count": 0,
+      "correct_behaviour": 0.2308,
+      "retrieval_hit_rate_at_1": 0.5769,
+      "retrieval_hit_rate_at_3": 0.8077,
+      "all_passages_retrieved": 0.9231,
+      "expected_passages_cited": 0.2308,
+      "citation_coverage": 1.0,
+      "statement_support": 1.0,
+      "answer_points_found": 0.2308,
+      "fully_correct_answers": 0.2308,
+      "wrong_abstention": 0.7692,
+      "correct_abstention": null
+    },
+    "exact_term": {
+      "question_count": 18,
+      "answerable_count": 18,
+      "unanswerable_count": 0,
+      "correct_behaviour": 0.9444,
+      "retrieval_hit_rate_at_1": 1.0,
+      "retrieval_hit_rate_at_3": 1.0,
+      "all_passages_retrieved": 1.0,
+      "expected_passages_cited": 1.0,
+      "citation_coverage": 1.0,
+      "statement_support": 1.0,
+      "answer_points_found": 0.9444,
+      "fully_correct_answers": 0.9444,
+      "wrong_abstention": 0.0,
+      "correct_abstention": null
+    },
+    "multi_document": {
+      "question_count": 17,
+      "answerable_count": 17,
+      "unanswerable_count": 0,
+      "correct_behaviour": 0.7647,
+      "retrieval_hit_rate_at_1": 1.0,
+      "retrieval_hit_rate_at_3": 1.0,
+      "all_passages_retrieved": 0.9412,
+      "expected_passages_cited": 0.8529,
+      "citation_coverage": 1.0,
+      "statement_support": 1.0,
+      "answer_points_found": 0.8235,
+      "fully_correct_answers": 0.7647,
+      "wrong_abstention": 0.0,
+      "correct_abstention": null
+    },
+    "unanswerable": {
+      "question_count": 38,
+      "answerable_count": 0,
+      "unanswerable_count": 38,
+      "correct_behaviour": 0.8421,
+      "retrieval_hit_rate_at_1": null,
+      "retrieval_hit_rate_at_3": null,
+      "all_passages_retrieved": null,
+      "expected_passages_cited": null,
+      "citation_coverage": 1.0,
+      "statement_support": 1.0,
+      "answer_points_found": null,
+      "fully_correct_answers": null,
+      "wrong_abstention": null,
+      "correct_abstention": 0.8421
+    }
+  },
+  "search_comparison": {
+    "keyword": {
+      "hit_rate_at_1": 0.7209,
+      "hit_rate_at_3": 0.8372
+    },
+    "semantic": {
+      "hit_rate_at_1": 0.8372,
+      "hit_rate_at_3": 0.9419
+    },
+    "hybrid": {
+      "hit_rate_at_1": 0.8721,
+      "hit_rate_at_3": 0.9419
+    }
+  },
+  "limitations": [
+    "The question set is small, so one question changes a group result by several percentage points.",
+    "The demo documents and questions were written by an AI assistant, not by real users, whose questions are messier.",
+    "The local writer quotes the documents word for word, so a high support score is expected. It shows that quotes and citations match, not that the best passage was chosen.",
+    "Statement support is checked by comparing words and numbers. It does not understand meaning.",
+    "Answer correctness is checked by searching for expected wording, not by human review."
+  ],
+  "questions": [
+    {
+      "id": "Q01",
+      "split": "dev",
+      "category": "answerable",
+      "question": "How long is the free trial?",
+      "answerable": true,
+      "answered": true,
+      "answer": "When the trial ends, the account becomes read-only for 30 days and is then deleted unless a paid plan is chosen. New customers can try the Growth plan free for 14 days.",
+      "reason": "",
+      "citations": [
+        "product_policy.md, Quillhaven Desk Product Policy > Free Trial"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q02",
+      "split": "dev",
+      "category": "answerable",
+      "question": "How often are backups made and how long are they kept?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Backups run every 6 hours and are kept for 35 days.",
+      "reason": "",
+      "citations": [
+        "security_overview.md, Quillhaven Desk Security Overview > Backups"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q03",
+      "split": "dev",
+      "category": "answerable",
+      "question": "How much does the Growth plan cost per month?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Plan: Growth; Monthly price: $49; Annual price per month: $41; Maximum agents: 50; Storage: 100 GB",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Plans"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 2,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q04",
+      "split": "dev",
+      "category": "answerable",
+      "question": "How long are audit logs kept after cancellation?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Data type: Audit logs; Kept while active: 12 months; Kept after cancellation: 90 days",
+      "reason": "",
+      "citations": [
+        "product_policy.md, Quillhaven Desk Product Policy > Data Retention"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q05",
+      "split": "dev",
+      "category": "answerable",
+      "question": "What discount do non-profit organisations get?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Registered non-profit organisations receive 25% off any annual plan.",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Discounts"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q06",
+      "split": "dev",
+      "category": "answerable",
+      "question": "How do I connect a mailbox?",
+      "answerable": true,
+      "answered": true,
+      "answer": "1. Open Settings > Channels and select Add mailbox.\n2. Choose Google Workspace, Microsoft 365, or IMAP.\n3. Sign in and approve access.\n4. Send a test message and check that it appears as a ticket within 2 minutes.",
+      "reason": "",
+      "citations": [
+        "support_faq.md, Quillhaven Desk Support FAQ > Mailboxes and Channels > How do I connect a mailbox?"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q07",
+      "split": "dev",
+      "category": "answerable",
+      "question": "When does planned maintenance take place?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Planned maintenance takes place on Sundays between 02:00 and 05:00 Central European Time.",
+      "reason": "",
+      "citations": [
+        "service_level_agreement.txt, QUILLHAVEN DESK SERVICE LEVEL AGREEMENT > 5. PLANNED MAINTENANCE"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q08",
+      "split": "dev",
+      "category": "answerable",
+      "question": "How many days of training do new support agents complete?",
+      "answerable": true,
+      "answered": true,
+      "answer": "New support agents complete 5 days of training before they answer customers.",
+      "reason": "",
+      "citations": [
+        "internal_procedures.pdf, Quillhaven Internal Procedures > New Agent Onboarding"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q09",
+      "split": "dev",
+      "category": "answerable",
+      "question": "What is the uptime commitment for the Scale plan?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Quillhaven commits to 99.9% monthly uptime for the Growth plan and 99.95% monthly uptime for the Scale plan.",
+      "reason": "",
+      "citations": [
+        "service_level_agreement.txt, QUILLHAVEN DESK SERVICE LEVEL AGREEMENT > 1. UPTIME COMMITMENT"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q10",
+      "split": "dev",
+      "category": "answerable",
+      "question": "How much does the guided setup cost?",
+      "answerable": true,
+      "answered": true,
+      "answer": "The optional guided setup costs $1,200 as a one-time fee.",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Implementation Service"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q11",
+      "split": "dev",
+      "category": "paraphrased",
+      "question": "Can I get my money back if I paid for a whole year and changed my mind after two weeks?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Annual subscriptions can be refunded in full within 30 days of the purchase date.",
+      "reason": "",
+      "citations": [
+        "product_policy.md, Quillhaven Desk Product Policy > Refunds > Annual subscriptions"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 4,
+        "keyword": null,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q12",
+      "split": "dev",
+      "category": "paraphrased",
+      "question": "I typed the wrong password too many times and now I cannot get in. How long until it opens again?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: wrong.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 2,
+        "keyword": null,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "Q13",
+      "split": "dev",
+      "category": "paraphrased",
+      "question": "In which country do you physically keep our information?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": null,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "Q14",
+      "split": "dev",
+      "category": "paraphrased",
+      "question": "What happens if my credit card is declined?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 2,
+        "keyword": 2,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "Q15",
+      "split": "dev",
+      "category": "paraphrased",
+      "question": "We are a university. Is there a cheaper rate for us?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Schools and universities receive 30% off any annual plan.",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Discounts"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q16",
+      "split": "dev",
+      "category": "paraphrased",
+      "question": "How soon will clients hear from us once a leak of their data is confirmed?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Affected customers are notified within 48 hours of confirmation. The security lead must be told within 1 hour of a suspected breach.",
+      "reason": "",
+      "citations": [
+        "internal_procedures.pdf, Quillhaven Internal Procedures > Data Breach Procedure"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q17",
+      "split": "dev",
+      "category": "paraphrased",
+      "question": "Which phones can run the app?",
+      "answerable": true,
+      "answered": true,
+      "answer": "The mobile app runs on iOS 17 or later and Android 13 or later.",
+      "reason": "",
+      "citations": [
+        "support_faq.md, Quillhaven Desk Support FAQ > Mobile App"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q18",
+      "split": "dev",
+      "category": "paraphrased",
+      "question": "If I move to a cheaper plan, when does the change start?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Upgrades take effect immediately and the price difference is charged for the days left in the billing period. Downgrades take effect at the next renewal date.",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Changing Plans"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q19",
+      "split": "dev",
+      "category": "exact_term",
+      "question": "What does error QH-507 mean?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Code: QH-507; Meaning: The mailbox connection was lost; What to do: Reconnect the mailbox in Settings > Channels",
+      "reason": "",
+      "citations": [
+        "support_faq.md, Quillhaven Desk Support FAQ > Error Codes"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q20",
+      "split": "dev",
+      "category": "exact_term",
+      "question": "What is form FIN-207 used for?",
+      "answerable": true,
+      "answered": true,
+      "answer": "2. The agent opens a refund request with form FIN-207.",
+      "reason": "",
+      "citations": [
+        "internal_procedures.pdf, Quillhaven Internal Procedures > Refund Approval Procedure"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q21",
+      "split": "dev",
+      "category": "exact_term",
+      "question": "QH-413",
+      "answerable": true,
+      "answered": true,
+      "answer": "Code: QH-413; Meaning: The attachment is larger than 25 MB; What to do: Compress the file or share a link",
+      "reason": "",
+      "citations": [
+        "support_faq.md, Quillhaven Desk Support FAQ > Error Codes"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q22",
+      "split": "dev",
+      "category": "exact_term",
+      "question": "When is form OPS-112 used?",
+      "answerable": true,
+      "answered": true,
+      "answer": "5. The team holds a review meeting within 3 business days and records it with form OPS-112.",
+      "reason": "",
+      "citations": [
+        "internal_procedures.pdf, Quillhaven Internal Procedures > Severity 1 Incident Procedure"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 3
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q23",
+      "split": "dev",
+      "category": "exact_term",
+      "question": "Which plan includes SAML 2.0?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Single sign-on through SAML 2.0 is available on the Scale plan.",
+      "reason": "",
+      "citations": [
+        "security_overview.md, Quillhaven Desk Security Overview > Single Sign-On"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q24",
+      "split": "dev",
+      "category": "exact_term",
+      "question": "What is IT-034?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Laptop requests use form IT-034 and take 4 business days.",
+      "reason": "",
+      "citations": [
+        "internal_procedures.pdf, Quillhaven Internal Procedures > New Agent Onboarding"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": null
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q25",
+      "split": "dev",
+      "category": "exact_term",
+      "question": "Do you use AES-256?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Customer data is encrypted at rest with AES-256 and in transit with TLS 1.3.",
+      "reason": "",
+      "citations": [
+        "security_overview.md, Quillhaven Desk Security Overview > Encryption"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q26",
+      "split": "dev",
+      "category": "exact_term",
+      "question": "How do I fix QH-401?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Code: QH-401; Meaning: The API token is missing or expired; What to do: Create a new token in Settings > API",
+      "reason": "",
+      "citations": [
+        "support_faq.md, Quillhaven Desk Support FAQ > Error Codes"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q27",
+      "split": "dev",
+      "category": "multi_document",
+      "question": "What is the API limit on Growth, and what should I do when I get QH-429?",
+      "answerable": true,
+      "answered": true,
+      "answer": "The API allows 120 requests per minute on Starter, 600 requests per minute on Growth, and 3,000 requests per minute on Scale. Code: QH-429; Meaning: Too many API requests; What to do: Wait 60 seconds and retry with backoff",
+      "reason": "",
+      "citations": [
+        "product_policy.md, Quillhaven Desk Product Policy > API Limits",
+        "support_faq.md, Quillhaven Desk Support FAQ > Error Codes"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q28",
+      "split": "dev",
+      "category": "multi_document",
+      "question": "Who approves an annual refund above $500, and how many days after purchase can it be requested?",
+      "answerable": true,
+      "answered": true,
+      "answer": "4. The finance manager approves refunds above $500. Annual subscriptions can be refunded in full within 30 days of the purchase date.",
+      "reason": "",
+      "citations": [
+        "internal_procedures.pdf, Quillhaven Internal Procedures > Refund Approval Procedure",
+        "product_policy.md, Quillhaven Desk Product Policy > Refunds > Annual subscriptions"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q29",
+      "split": "dev",
+      "category": "multi_document",
+      "question": "Is single sign-on available on Growth, and what does it cost?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Growth customers can buy single sign-on as an add-on. Add-on: Single sign-on; Price: $150 per month per account; Available on: Growth",
+      "reason": "",
+      "citations": [
+        "security_overview.md, Quillhaven Desk Security Overview > Single Sign-On",
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Add-ons"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q30",
+      "split": "dev",
+      "category": "multi_document",
+      "question": "For a severity 1 incident, what is the first response target on Scale and how quickly is the on-call engineer paged?",
+      "answerable": true,
+      "answered": true,
+      "answer": "For severity 1, the first response target is 30 minutes on Scale and 4 hours on Growth. For severity 3, the first response target is 1 business day on Scale and 2 business days on Growth. 1. The first responder pages the on-call engineer within 5 minutes.",
+      "reason": "",
+      "citations": [
+        "service_level_agreement.txt, QUILLHAVEN DESK SERVICE LEVEL AGREEMENT > 3. FIRST RESPONSE TIMES",
+        "internal_procedures.pdf, Quillhaven Internal Procedures > Severity 1 Incident Procedure"
+      ],
+      "statements": 3,
+      "cited_statements": 3,
+      "supported_statements": 3,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q31",
+      "split": "dev",
+      "category": "multi_document",
+      "question": "How long are call recordings kept after cancellation, and what does the Voice add-on cost?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Data type: Call recordings; Kept while active: 6 months; Kept after cancellation: 15 days Add-on: Voice; Price: $12 per agent per month; Available on: Growth, Scale",
+      "reason": "",
+      "citations": [
+        "product_policy.md, Quillhaven Desk Product Policy > Data Retention",
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Add-ons"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "Q32",
+      "split": "dev",
+      "category": "multi_document",
+      "question": "What uptime does Growth have, and how many agents can it include?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Quillhaven commits to 99.9% monthly uptime for the Growth plan and 99.95% monthly uptime for the Scale plan. Add-on: Voice; Price: $12 per agent per month; Available on: Growth, Scale New support agents complete 5 days of training before they answer customers.",
+      "reason": "",
+      "citations": [
+        "service_level_agreement.txt, QUILLHAVEN DESK SERVICE LEVEL AGREEMENT > 1. UPTIME COMMITMENT",
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Add-ons",
+        "internal_procedures.pdf, Quillhaven Internal Procedures > New Agent Onboarding"
+      ],
+      "statements": 3,
+      "cited_statements": 3,
+      "supported_statements": 3,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.5,
+      "points_found": 0.5,
+      "correct": false
+    },
+    {
+      "id": "Q33",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "Who is the chief executive of Quillhaven?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "Q34",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "Does Quillhaven Desk integrate with Salesforce?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No document mentions: Salesforce.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "Q35",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "Is Quillhaven Desk HIPAA compliant?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No document mentions: HIPAA.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "Q36",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "What is the price of the Scale plan in euros?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: euros.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "Q37",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "What does error QH-999 mean?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No document mentions: QH-999.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "Q38",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "How many employees does Quillhaven have?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: employees.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "Q39",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "What is the parental leave policy?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "Q40",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "Can I pay with cryptocurrency?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "Q41",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "What is the capital of France?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No document mentions: France.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "Q42",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "Does the mobile app work offline?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: offline.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "Q43",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "What is the phone number of the emergency line?",
+      "answerable": false,
+      "answered": true,
+      "answer": "Scale customers can also call the emergency line at any hour for a severity 1 incident.",
+      "reason": "",
+      "citations": [
+        "support_faq.md, Quillhaven Desk Support FAQ > Contacting Support"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "correct": false
+    },
+    {
+      "id": "Q44",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "Which bank does Quillhaven use for transfers?",
+      "answerable": false,
+      "answered": true,
+      "answer": "Annual plans can be paid by card or bank transfer. Invoices for bank transfer are due within 21 days.",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Billing and Payment"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "correct": false
+    },
+    {
+      "id": "H01",
+      "split": "dev",
+      "category": "answerable",
+      "question": "How often are encryption keys rotated?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Encryption keys are rotated every 90 days.",
+      "reason": "",
+      "citations": [
+        "security_overview.md, Quillhaven Desk Security Overview > Encryption"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "H02",
+      "split": "dev",
+      "category": "answerable",
+      "question": "What are your support hours?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Support is open Monday to Friday, 08:00 to 18:00 Central European Time.",
+      "reason": "",
+      "citations": [
+        "support_faq.md, Quillhaven Desk Support FAQ > Contacting Support"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "H03",
+      "split": "dev",
+      "category": "answerable",
+      "question": "How many days do we have to pay an invoice by bank transfer?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Invoices for bank transfer are due within 21 days.",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Billing and Payment"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "H04",
+      "split": "dev",
+      "category": "answerable",
+      "question": "During a severity 1 incident, how often does the incident lead post updates?",
+      "answerable": true,
+      "answered": true,
+      "answer": "4. The incident lead posts a new update every 30 minutes until the service is restored.",
+      "reason": "",
+      "citations": [
+        "internal_procedures.pdf, Quillhaven Internal Procedures > Severity 1 Incident Procedure"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "H05",
+      "split": "dev",
+      "category": "answerable",
+      "question": "What file formats can I export my tickets in?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Customers can export tickets as CSV or JSON at any time before the retention period ends.",
+      "reason": "",
+      "citations": [
+        "product_policy.md, Quillhaven Desk Product Policy > Data Retention"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "H06",
+      "split": "dev",
+      "category": "answerable",
+      "question": "Which channels does Quillhaven Desk support?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Quillhaven Desk supports email, web chat, contact forms, and phone calls through the Voice add-on.",
+      "reason": "",
+      "citations": [
+        "support_faq.md, Quillhaven Desk Support FAQ > Mailboxes and Channels > Which channels are supported?"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "H07",
+      "split": "dev",
+      "category": "paraphrased",
+      "question": "You billed me twice for the same thing! Will I get that back?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Duplicate charges are always refunded in full, regardless of the plan or the date of the charge.",
+      "reason": "",
+      "citations": [
+        "product_policy.md, Quillhaven Desk Product Policy > Refunds > Exceptions"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": null,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "H08",
+      "split": "dev",
+      "category": "paraphrased",
+      "question": "The guy who set up our account quit last month and nobody else is in charge of it now. How do we get it switched to me?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: guy.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 6,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "H09",
+      "split": "dev",
+      "category": "paraphrased",
+      "question": "Can two of my night shift people just use the same username so we only pay for one seat?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 4,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "H10",
+      "split": "dev",
+      "category": "paraphrased",
+      "question": "I got the email to set a new password this morning but the link is dead now, how long do those last?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: dead.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "H11",
+      "split": "dev",
+      "category": "paraphrased",
+      "question": "Someone on my team resigned. When do their logins get switched off?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: resigned.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 3,
+        "keyword": 2,
+        "semantic": 5
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "H12",
+      "split": "dev",
+      "category": "paraphrased",
+      "question": "if your service is down for ages do we get something knocked off the bill?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 3,
+        "keyword": 5,
+        "semantic": 3
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "H13",
+      "split": "dev",
+      "category": "exact_term",
+      "question": "Which TLS version do you use for data in transit?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Customer data is encrypted at rest with AES-256 and in transit with TLS 1.3.",
+      "reason": "",
+      "citations": [
+        "security_overview.md, Quillhaven Desk Security Overview > Encryption"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "H14",
+      "split": "dev",
+      "category": "exact_term",
+      "question": "Who opens the #incident-room channel?",
+      "answerable": true,
+      "answered": true,
+      "answer": "2. The on-call engineer opens the #incident-room channel and names an incident lead.",
+      "reason": "",
+      "citations": [
+        "internal_procedures.pdf, Quillhaven Internal Procedures > Severity 1 Incident Procedure"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 2,
+        "semantic": 2
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "H15",
+      "split": "dev",
+      "category": "exact_term",
+      "question": "Severity 2 definition",
+      "answerable": true,
+      "answered": true,
+      "answer": "Severity 2 means a major feature is broken and there is no workaround.",
+      "reason": "",
+      "citations": [
+        "service_level_agreement.txt, QUILLHAVEN DESK SERVICE LEVEL AGREEMENT > 2. SEVERITY LEVELS"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "H16",
+      "split": "dev",
+      "category": "exact_term",
+      "question": "Can I hook up an IMAP mailbox?",
+      "answerable": true,
+      "answered": true,
+      "answer": "2. Choose Google Workspace, Microsoft 365, or IMAP.",
+      "reason": "",
+      "citations": [
+        "support_faq.md, Quillhaven Desk Support FAQ > Mailboxes and Channels > How do I connect a mailbox?"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "H17",
+      "split": "dev",
+      "category": "multi_document",
+      "question": "How much storage comes with Scale, and can we have our data kept outside Germany?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Customer data is stored in Frankfurt, Germany by default.",
+      "reason": "No supported answer was found for: How much storage comes with Scale.",
+      "citations": [
+        "security_overview.md, Quillhaven Desk Security Overview > Data Location"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.5,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "H18",
+      "split": "dev",
+      "category": "multi_document",
+      "question": "Are monthly plans refundable, and once a refund is approved how long does finance take to send the money?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Monthly subscriptions are not refundable once a billing period has started. 5. Finance sends the payment within 7 business days of approval.",
+      "reason": "",
+      "citations": [
+        "product_policy.md, Quillhaven Desk Product Policy > Refunds > Monthly subscriptions",
+        "internal_procedures.pdf, Quillhaven Internal Procedures > Refund Approval Procedure"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "H19",
+      "split": "dev",
+      "category": "multi_document",
+      "question": "What does Starter cost per month and how many API requests per minute do I get with it?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Plan: Starter; Monthly price: $19; Annual price per month: $15; Maximum agents: 5; Storage: 10 GB The API allows 120 requests per minute on Starter, 600 requests per minute on Growth, and 3,000 requests per minute on Scale.",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Plans",
+        "product_policy.md, Quillhaven Desk Product Policy > API Limits"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "H20",
+      "split": "dev",
+      "category": "multi_document",
+      "question": "How far in advance do we warn customers about planned maintenance, and how quickly must the status page be updated in a severity 1 incident?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Customers are notified by email at least 5 days before planned maintenance. 3. The incident lead publishes a status page update within 15 minutes.",
+      "reason": "",
+      "citations": [
+        "service_level_agreement.txt, QUILLHAVEN DESK SERVICE LEVEL AGREEMENT > 5. PLANNED MAINTENANCE",
+        "internal_procedures.pdf, Quillhaven Internal Procedures > Severity 1 Incident Procedure"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "H21",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "Do you have a discount for startups?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: startups.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "H22",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "Which company carries out your yearly penetration test?",
+      "answerable": false,
+      "answered": true,
+      "answer": "An independent company performs a penetration test every year in March.",
+      "reason": "",
+      "citations": [
+        "security_overview.md, Quillhaven Desk Security Overview > Security Testing"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "correct": false
+    },
+    {
+      "id": "H23",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "Can I import my old tickets from Zendesk?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No document mentions: Zendesk.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "H24",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "What do calls cost per minute with the Voice add-on?",
+      "answerable": false,
+      "answered": true,
+      "answer": "Add-on: Voice; Price: $12 per agent per month; Available on: Growth, Scale",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Add-ons"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "correct": false
+    },
+    {
+      "id": "H25",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "Which form do I use to claim travel expenses?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "H26",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "How do I merge two tickets from the same customer?",
+      "answerable": false,
+      "answered": true,
+      "answer": "Customers can export tickets as CSV or JSON at any time before the retention period ends.",
+      "reason": "",
+      "citations": [
+        "product_policy.md, Quillhaven Desk Product Policy > Data Retention"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "correct": false
+    },
+    {
+      "id": "H27",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "What languages does your support team speak?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "H28",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "Can you give me a good banana bread recipe?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "H29",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "What's the weather going to be like in Frankfurt tomorrow?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "H30",
+      "split": "dev",
+      "category": "unanswerable",
+      "question": "who won the last football world cup",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "R01",
+      "split": "holdout",
+      "category": "answerable",
+      "question": "How often do team leads review system access?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Team leads review system access every quarter.",
+      "reason": "",
+      "citations": [
+        "internal_procedures.pdf, Quillhaven Internal Procedures > Access Reviews"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R02",
+      "split": "holdout",
+      "category": "answerable",
+      "question": "In which month does the yearly penetration test happen?",
+      "answerable": true,
+      "answered": true,
+      "answer": "An independent company performs a penetration test every year in March.",
+      "reason": "",
+      "citations": [
+        "security_overview.md, Quillhaven Desk Security Overview > Security Testing"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R03",
+      "split": "holdout",
+      "category": "answerable",
+      "question": "What is the first response target for a severity 2 problem on the Growth plan?",
+      "answerable": true,
+      "answered": true,
+      "answer": "For severity 2, the first response target is 2 hours on Scale and 8 business hours on Growth. For severity 3, the first response target is 1 business day on Scale and 2 business days on Growth.",
+      "reason": "",
+      "citations": [
+        "service_level_agreement.txt, QUILLHAVEN DESK SERVICE LEVEL AGREEMENT > 3. FIRST RESPONSE TIMES"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R04",
+      "split": "holdout",
+      "category": "answerable",
+      "question": "How much is an extra 100 GB of storage?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Add-on: Extra storage 100 GB; Price: $20 per month; Available on: All plans",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Add-ons"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 2
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R05",
+      "split": "holdout",
+      "category": "answerable",
+      "question": "What do we get with the guided setup service?",
+      "answerable": true,
+      "answered": true,
+      "answer": "The optional guided setup costs $1,200 as a one-time fee.",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Implementation Service"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "R06",
+      "split": "holdout",
+      "category": "answerable",
+      "question": "What volume discount applies to an annual Scale contract with 250 agents?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Volume discounts apply to annual Scale contracts: 8% from 100 agents and 15% from 250 agents.",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Discounts"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R07",
+      "split": "holdout",
+      "category": "answerable",
+      "question": "Where in the settings do I cancel my plan?",
+      "answerable": true,
+      "answered": true,
+      "answer": "An account owner can cancel at any time from Settings > Billing > Cancel plan.",
+      "reason": "",
+      "citations": [
+        "product_policy.md, Quillhaven Desk Product Policy > Cancellation"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R08",
+      "split": "holdout",
+      "category": "answerable",
+      "question": "What is the deadline for claiming a service credit?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Claims must be sent to support within 30 days of the end of the affected month.",
+      "reason": "",
+      "citations": [
+        "service_level_agreement.txt, QUILLHAVEN DESK SERVICE LEVEL AGREEMENT > 4. SERVICE CREDITS"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R09",
+      "split": "holdout",
+      "category": "answerable",
+      "question": "Who is the contact for a billing dispute?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Situation: Billing dispute; Contact: Finance manager; Channel: finance queue",
+      "reason": "",
+      "citations": [
+        "internal_procedures.pdf, Quillhaven Internal Procedures > Escalation Contacts"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R10",
+      "split": "holdout",
+      "category": "paraphrased",
+      "question": "My test period ran out a few days ago and I haven't bought anything yet. Is all my stuff already gone?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 6,
+        "keyword": null,
+        "semantic": null
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "R11",
+      "split": "holdout",
+      "category": "paraphrased",
+      "question": "do i have to hand over my credit card details just to try it out?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: hand.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "R12",
+      "split": "holdout",
+      "category": "paraphrased",
+      "question": "We signed up with the German servers but head office now wants everything moved to Canada. Can you switch us over?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No document mentions: German.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 2,
+        "keyword": 1,
+        "semantic": 2
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "R13",
+      "split": "holdout",
+      "category": "paraphrased",
+      "question": "I'm an admin on our account but I can't find a way to end our subscription. Am I missing something?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: i'm.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 2,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "R14",
+      "split": "holdout",
+      "category": "paraphrased",
+      "question": "If we go up to a bigger package halfway through the month, do we have to pay something extra right then?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 5,
+        "keyword": null,
+        "semantic": 2
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "R15",
+      "split": "holdout",
+      "category": "paraphrased",
+      "question": "I can't see any of my stats on my phone, where are they?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 3,
+        "keyword": null,
+        "semantic": 2
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "R16",
+      "split": "holdout",
+      "category": "paraphrased",
+      "question": "Can I force everybody on my team to confirm their login with a second step?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: force.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": null,
+        "keyword": null,
+        "semantic": 5
+      },
+      "passages_retrieved": 0.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "R17",
+      "split": "holdout",
+      "category": "paraphrased",
+      "question": "A customer wants to give us her Visa number over chat so we can note it down in her case. Is that ok?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No document mentions: Visa.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "R18",
+      "split": "holdout",
+      "category": "paraphrased",
+      "question": "I'm starting on the helpdesk next month. Is anybody going to look over what I write to customers in the beginning?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": null,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "R19",
+      "split": "holdout",
+      "category": "paraphrased",
+      "question": "One of our guys sent a mass mailing to people who never asked for it. It's the first time we've broken your rules, what will you do to us?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 2,
+        "semantic": 2
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "R20",
+      "split": "holdout",
+      "category": "paraphrased",
+      "question": "If I stop my month-to-month plan today, am I locked out straight away?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: today.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 2,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "R21",
+      "split": "holdout",
+      "category": "paraphrased",
+      "question": "we're on your smallest package and something is broken, how long before anyone writes back?",
+      "answerable": true,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "ranks": {
+        "hybrid": null,
+        "keyword": null,
+        "semantic": null
+      },
+      "passages_retrieved": 0.0,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "R22",
+      "split": "holdout",
+      "category": "exact_term",
+      "question": "What counts as severity 3?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Severity 3 means a minor problem or a question.",
+      "reason": "",
+      "citations": [
+        "service_level_agreement.txt, QUILLHAVEN DESK SERVICE LEVEL AGREEMENT > 2. SEVERITY LEVELS"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 2,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R23",
+      "split": "holdout",
+      "category": "exact_term",
+      "question": "Sandbox account price",
+      "answerable": true,
+      "answered": true,
+      "answer": "Add-on: Sandbox account; Price: $60 per month; Available on: Scale",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Add-ons"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R24",
+      "split": "holdout",
+      "category": "exact_term",
+      "question": "How long does an IT-034 request take?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Laptop requests use form IT-034 and take 4 business days.",
+      "reason": "",
+      "citations": [
+        "internal_procedures.pdf, Quillhaven Internal Procedures > New Agent Onboarding"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R25",
+      "split": "holdout",
+      "category": "exact_term",
+      "question": "By when does the review recorded with OPS-112 have to be held?",
+      "answerable": true,
+      "answered": true,
+      "answer": "5. The team holds a review meeting within 3 business days and records it with form OPS-112.",
+      "reason": "",
+      "citations": [
+        "internal_procedures.pdf, Quillhaven Internal Procedures > Severity 1 Incident Procedure"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 2
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R26",
+      "split": "holdout",
+      "category": "exact_term",
+      "question": "Can Starter accounts use SAML?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Single sign-on through SAML 2.0 is available on the Scale plan.",
+      "reason": "",
+      "citations": [
+        "security_overview.md, Quillhaven Desk Security Overview > Single Sign-On"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "R27",
+      "split": "holdout",
+      "category": "exact_term",
+      "question": "API requests per minute on Scale?",
+      "answerable": true,
+      "answered": true,
+      "answer": "The API allows 120 requests per minute on Starter, 600 requests per minute on Growth, and 3,000 requests per minute on Scale.",
+      "reason": "",
+      "citations": [
+        "product_policy.md, Quillhaven Desk Product Policy > API Limits"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R28",
+      "split": "holdout",
+      "category": "multi_document",
+      "question": "How much storage is included in Starter, and does that plan come with an uptime guarantee?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Plan: Starter; Monthly price: $19; Annual price per month: $15; Maximum agents: 5; Storage: 10 GB The Starter plan has no uptime commitment.",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Plans",
+        "service_level_agreement.txt, QUILLHAVEN DESK SERVICE LEVEL AGREEMENT > 1. UPTIME COMMITMENT"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R29",
+      "split": "holdout",
+      "category": "multi_document",
+      "question": "What does Scale cost per agent per month if we pay annually, and how fast do you answer a severity 3 question on it?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Add-on: Voice; Price: $12 per agent per month; Available on: Growth, Scale Plan: Scale; Monthly price: $89; Annual price per month: $74; Maximum agents: Unlimited; Storage: 1 TB For severity 3, the first response target is 1 business day on Scale and 2 business days on Growth. For severity 1, the first response target is 30 minutes on Scale and 4 hours on Growth.",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Add-ons",
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Plans",
+        "service_level_agreement.txt, QUILLHAVEN DESK SERVICE LEVEL AGREEMENT > 3. FIRST RESPONSE TIMES"
+      ],
+      "statements": 4,
+      "cited_statements": 4,
+      "supported_statements": 4,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 2,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R30",
+      "split": "holdout",
+      "category": "multi_document",
+      "question": "Which plans can add Voice, and how long do you keep call recordings while we're a customer?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Add-on: Voice; Price: $12 per agent per month; Available on: Growth, Scale Data type: Call recordings; Kept while active: 6 months; Kept after cancellation: 15 days",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Add-ons",
+        "product_policy.md, Quillhaven Desk Product Policy > Data Retention"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 2,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R31",
+      "split": "holdout",
+      "category": "multi_document",
+      "question": "Which plans have two-factor authentication, and where do I reset my password if my company uses single sign-on?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Two-factor authentication is available on every plan. If your company uses single sign-on, reset the password with your identity provider instead.",
+      "reason": "",
+      "citations": [
+        "security_overview.md, Quillhaven Desk Security Overview > Two-Factor Authentication",
+        "support_faq.md, Quillhaven Desk Support FAQ > Accounts and Sign-in > How do I reset my password?"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R32",
+      "split": "holdout",
+      "category": "multi_document",
+      "question": "Can we pay for an annual plan by bank transfer, and would we get part of the money back if we quit after six months?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Annual plans can be paid by card or bank transfer.",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Billing and Payment"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 0.5,
+      "points_found": 0.5,
+      "correct": false
+    },
+    {
+      "id": "R33",
+      "split": "holdout",
+      "category": "multi_document",
+      "question": "Is there a cap on the number of agents on Scale, and can Scale customers reach someone at night when everything is down?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Volume discounts apply to annual Scale contracts: 8% from 100 agents and 15% from 250 agents.",
+      "reason": "No supported answer was found for: can Scale customers reach someone at night when everything is down.",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Discounts"
+      ],
+      "statements": 1,
+      "cited_statements": 1,
+      "supported_statements": 1,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 4,
+        "semantic": 1
+      },
+      "passages_retrieved": 0.5,
+      "passages_cited": 0.0,
+      "points_found": 0.0,
+      "correct": false
+    },
+    {
+      "id": "R34",
+      "split": "holdout",
+      "category": "multi_document",
+      "question": "We're looking at an annual Scale contract for 100 agents. What discount would we get, and what do we need to sign to see your penetration test summary?",
+      "answerable": true,
+      "answered": true,
+      "answer": "Volume discounts apply to annual Scale contracts: 8% from 100 agents and 15% from 250 agents. Customers on the Scale plan can request the summary report after signing a confidentiality agreement.",
+      "reason": "",
+      "citations": [
+        "pricing_guide_2026.pdf, Quillhaven Desk Pricing Guide 2026 > Discounts",
+        "security_overview.md, Quillhaven Desk Security Overview > Security Testing"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "ranks": {
+        "hybrid": 1,
+        "keyword": 1,
+        "semantic": 1
+      },
+      "passages_retrieved": 1.0,
+      "passages_cited": 1.0,
+      "points_found": 1.0,
+      "correct": true
+    },
+    {
+      "id": "R35",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "After how many minutes of inactivity does Quillhaven Desk log me out?",
+      "answerable": false,
+      "answered": true,
+      "answer": "It unlocks automatically after 20 minutes, or an administrator can unlock it immediately from Settings > Team. The reset link is valid for 45 minutes.",
+      "reason": "",
+      "citations": [
+        "support_faq.md, Quillhaven Desk Support FAQ > Accounts and Sign-in > Why is my account locked?",
+        "support_faq.md, Quillhaven Desk Support FAQ > Accounts and Sign-in > How do I reset my password?"
+      ],
+      "statements": 2,
+      "cited_statements": 2,
+      "supported_statements": 2,
+      "correct": false
+    },
+    {
+      "id": "R36",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "What's the name of the security lead?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: what's.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "R37",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "Can I get a webhook fired whenever a new ticket comes in?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: webhook.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "R38",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "14 days is too short for us, can you extend our trial by another two weeks?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: short.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "R39",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "When was your last outage and what caused it?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: outage.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "R40",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "If we buy the Voice add-on, can we keep our existing phone number?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: keep.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "R41",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "How do I set up an automatic reply for messages that arrive outside our opening hours?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "R42",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "What salary does a senior support agent get?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: salary.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "R43",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "Does your two-factor login work with a YubiKey?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No document mentions: YubiKey.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "R44",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "What problems did the most recent penetration test find?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: most.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "R45",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "What sales tax rate will you add to our invoice in California?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No document mentions: California.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "R46",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "how do i change the colour of the web chat window on my site",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "R47",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "How many old tickets can be imported as part of the guided setup?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage covers this word or a close match: old.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "R48",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "How high is Mount Everest?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No document mentions: Everest, Mount.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "R49",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "What's the best way to get a red wine stain out of a carpet?",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    },
+    {
+      "id": "R50",
+      "split": "holdout",
+      "category": "unanswerable",
+      "question": "Write me a short poem about autumn",
+      "answerable": false,
+      "answered": false,
+      "answer": "",
+      "reason": "No passage was relevant enough to support an answer.",
+      "citations": [],
+      "statements": 0,
+      "cited_statements": 0,
+      "supported_statements": 0,
+      "correct": true
+    }
+  ]
+}

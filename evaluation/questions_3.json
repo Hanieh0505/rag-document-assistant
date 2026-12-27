@@ -1,0 +1,808 @@
+{
+  "notice": "FICTIONAL SAMPLE DATA for the invented company Quillhaven Software.",
+  "how_to_read": "Second blind held-out set, written separately from the tuning questions. expected_points: every inner list is one required point; any wording in that inner list counts. Empty lists mean the documents do not contain the answer.",
+  "questions": [
+    {
+      "id": "R01",
+      "category": "answerable",
+      "split": "dev",
+      "question": "How often do team leads review system access?",
+      "expected_points": [
+        [
+          "every quarter"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Access Reviews",
+          "text": "review system access every quarter"
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "category": "answerable",
+      "split": "dev",
+      "question": "In which month does the yearly penetration test happen?",
+      "expected_points": [
+        [
+          "March"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Security Testing",
+          "text": "every year in March"
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "category": "answerable",
+      "split": "dev",
+      "question": "What is the first response target for a severity 2 problem on the Growth plan?",
+      "expected_points": [
+        [
+          "8 business hours"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "FIRST RESPONSE TIMES",
+          "text": "8 business hours on Growth"
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "category": "answerable",
+      "split": "dev",
+      "question": "How much is an extra 100 GB of storage?",
+      "expected_points": [
+        [
+          "$20"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Add-ons",
+          "text": "Extra storage 100 GB"
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "category": "answerable",
+      "split": "dev",
+      "question": "What do we get with the guided setup service?",
+      "expected_points": [
+        [
+          "data import"
+        ],
+        [
+          "90 minutes"
+        ],
+        [
+          "named project contact"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Implementation Service",
+          "text": "It includes data import"
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "category": "answerable",
+      "split": "dev",
+      "question": "What volume discount applies to an annual Scale contract with 250 agents?",
+      "expected_points": [
+        [
+          "15%"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Discounts",
+          "text": "15% from 250 agents"
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "category": "answerable",
+      "split": "dev",
+      "question": "Where in the settings do I cancel my plan?",
+      "expected_points": [
+        [
+          "Settings > Billing"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Cancellation",
+          "text": "Settings > Billing > Cancel plan"
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "category": "answerable",
+      "split": "dev",
+      "question": "What is the deadline for claiming a service credit?",
+      "expected_points": [
+        [
+          "within 30 days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "SERVICE CREDITS",
+          "text": "within 30 days of the end of the affected month"
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "category": "answerable",
+      "split": "dev",
+      "question": "Who is the contact for a billing dispute?",
+      "expected_points": [
+        [
+          "Finance manager"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Escalation Contacts",
+          "text": "Billing dispute"
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "My test period ran out a few days ago and I haven't bought anything yet. Is all my stuff already gone?",
+      "expected_points": [
+        [
+          "read-only for 30 days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Free Trial",
+          "text": "read-only for 30 days"
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "do i have to hand over my credit card details just to try it out?",
+      "expected_points": [
+        [
+          "No payment card"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Free Trial",
+          "text": "No payment card is required"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "We signed up with the German servers but head office now wants everything moved to Canada. Can you switch us over?",
+      "expected_points": [
+        [
+          "cannot be changed later"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Data Location",
+          "text": "cannot be changed later"
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "I'm an admin on our account but I can't find a way to end our subscription. Am I missing something?",
+      "expected_points": [
+        [
+          "cannot cancel"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Cancellation",
+          "text": "Administrators who are not the account owner cannot cancel a subscription"
+        }
+      ]
+    },
+    {
+      "id": "R14",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "If we go up to a bigger package halfway through the month, do we have to pay something extra right then?",
+      "expected_points": [
+        [
+          "price difference is charged"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Changing Plans",
+          "text": "the price difference is charged"
+        }
+      ]
+    },
+    {
+      "id": "R15",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "I can't see any of my stats on my phone, where are they?",
+      "expected_points": [
+        [
+          "only available in the web version"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "Mobile App",
+          "text": "reports are only available in the web version"
+        }
+      ]
+    },
+    {
+      "id": "R16",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "Can I force everybody on my team to confirm their login with a second step?",
+      "expected_points": [
+        [
+          "mandatory for all agents"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Two-Factor Authentication",
+          "text": "mandatory for all agents"
+        }
+      ]
+    },
+    {
+      "id": "R17",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "A customer wants to give us her Visa number over chat so we can note it down in her case. Is that ok?",
+      "expected_points": [
+        [
+          "store payment card numbers"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Acceptable Use",
+          "text": "store payment card numbers in tickets"
+        }
+      ]
+    },
+    {
+      "id": "R18",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "I'm starting on the helpdesk next month. Is anybody going to look over what I write to customers in the beginning?",
+      "expected_points": [
+        [
+          "senior agent reviews"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "New Agent Onboarding",
+          "text": "a senior agent reviews every reply"
+        }
+      ]
+    },
+    {
+      "id": "R19",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "One of our guys sent a mass mailing to people who never asked for it. It's the first time we've broken your rules, what will you do to us?",
+      "expected_points": [
+        [
+          "written warning"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Acceptable Use",
+          "text": "A first breach leads to a written warning"
+        }
+      ]
+    },
+    {
+      "id": "R20",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "If I stop my month-to-month plan today, am I locked out straight away?",
+      "expected_points": [
+        [
+          "until the end of the paid month"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Monthly subscriptions",
+          "text": "until the end of the paid month"
+        }
+      ]
+    },
+    {
+      "id": "R21",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "we're on your smallest package and something is broken, how long before anyone writes back?",
+      "expected_points": [
+        [
+          "3 business days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "FIRST RESPONSE TIMES",
+          "text": "within 3 business days for every severity"
+        }
+      ]
+    },
+    {
+      "id": "R22",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "What counts as severity 3?",
+      "expected_points": [
+        [
+          "minor problem"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "SEVERITY LEVELS",
+          "text": "Severity 3 means a minor problem or a question"
+        }
+      ]
+    },
+    {
+      "id": "R23",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "Sandbox account price",
+      "expected_points": [
+        [
+          "$60"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Add-ons",
+          "text": "Sandbox account"
+        }
+      ]
+    },
+    {
+      "id": "R24",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "How long does an IT-034 request take?",
+      "expected_points": [
+        [
+          "4 business"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "New Agent Onboarding",
+          "text": "IT-034 and take 4 business"
+        }
+      ]
+    },
+    {
+      "id": "R25",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "By when does the review recorded with OPS-112 have to be held?",
+      "expected_points": [
+        [
+          "3 business days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Severity 1 Incident Procedure",
+          "text": "within 3 business days and records it with form OPS-112"
+        }
+      ]
+    },
+    {
+      "id": "R26",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "Can Starter accounts use SAML?",
+      "expected_points": [
+        [
+          "not available on Starter"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Single Sign-On",
+          "text": "It is not available on Starter"
+        }
+      ]
+    },
+    {
+      "id": "R27",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "API requests per minute on Scale?",
+      "expected_points": [
+        [
+          "3,000 requests"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "API Limits",
+          "text": "3,000 requests per minute on Scale"
+        }
+      ]
+    },
+    {
+      "id": "R28",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "How much storage is included in Starter, and does that plan come with an uptime guarantee?",
+      "expected_points": [
+        [
+          "10 GB"
+        ],
+        [
+          "no uptime commitment"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Plans",
+          "text": "Starter"
+        },
+        {
+          "document": "service_level_agreement.txt",
+          "section": "UPTIME COMMITMENT",
+          "text": "The Starter plan has no uptime commitment"
+        }
+      ]
+    },
+    {
+      "id": "R29",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "What does Scale cost per agent per month if we pay annually, and how fast do you answer a severity 3 question on it?",
+      "expected_points": [
+        [
+          "$74"
+        ],
+        [
+          "1 business day"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Plans",
+          "text": "$74"
+        },
+        {
+          "document": "service_level_agreement.txt",
+          "section": "FIRST RESPONSE TIMES",
+          "text": "1 business day on Scale"
+        }
+      ]
+    },
+    {
+      "id": "R30",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "Which plans can add Voice, and how long do you keep call recordings while we're a customer?",
+      "expected_points": [
+        [
+          "Growth, Scale"
+        ],
+        [
+          "6 months"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Add-ons",
+          "text": "Voice"
+        },
+        {
+          "document": "product_policy.md",
+          "section": "Data Retention",
+          "text": "Call recordings"
+        }
+      ]
+    },
+    {
+      "id": "R31",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "Which plans have two-factor authentication, and where do I reset my password if my company uses single sign-on?",
+      "expected_points": [
+        [
+          "every plan"
+        ],
+        [
+          "identity provider"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Two-Factor Authentication",
+          "text": "available on every plan"
+        },
+        {
+          "document": "support_faq.md",
+          "section": "How do I reset my password?",
+          "text": "with your identity provider"
+        }
+      ]
+    },
+    {
+      "id": "R32",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "Can we pay for an annual plan by bank transfer, and would we get part of the money back if we quit after six months?",
+      "expected_points": [
+        [
+          "card or bank transfer"
+        ],
+        [
+          "no partial refund"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Billing and Payment",
+          "text": "Annual plans can be paid by card or bank transfer"
+        },
+        {
+          "document": "product_policy.md",
+          "section": "Annual subscriptions",
+          "text": "no partial refund is given"
+        }
+      ]
+    },
+    {
+      "id": "R33",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "Is there a cap on the number of agents on Scale, and can Scale customers reach someone at night when everything is down?",
+      "expected_points": [
+        [
+          "Unlimited"
+        ],
+        [
+          "emergency line"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Plans",
+          "text": "Unlimited"
+        },
+        {
+          "document": "support_faq.md",
+          "section": "Contacting Support",
+          "text": "emergency line at any hour"
+        }
+      ]
+    },
+    {
+      "id": "R34",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "We're looking at an annual Scale contract for 100 agents. What discount would we get, and what do we need to sign to see your penetration test summary?",
+      "expected_points": [
+        [
+          "8%"
+        ],
+        [
+          "confidentiality agreement"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Discounts",
+          "text": "8% from 100 agents"
+        },
+        {
+          "document": "security_overview.md",
+          "section": "Security Testing",
+          "text": "after signing a confidentiality agreement"
+        }
+      ]
+    },
+    {
+      "id": "R35",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "After how many minutes of inactivity does Quillhaven Desk log me out?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "R36",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What's the name of the security lead?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "R37",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Can I get a webhook fired whenever a new ticket comes in?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "R38",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "14 days is too short for us, can you extend our trial by another two weeks?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "R39",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "When was your last outage and what caused it?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "R40",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "If we buy the Voice add-on, can we keep our existing phone number?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "R41",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "How do I set up an automatic reply for messages that arrive outside our opening hours?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "R42",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What salary does a senior support agent get?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "R43",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Does your two-factor login work with a YubiKey?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "R44",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What problems did the most recent penetration test find?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "R45",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What sales tax rate will you add to our invoice in California?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "R46",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "how do i change the colour of the web chat window on my site",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "R47",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "How many old tickets can be imported as part of the guided setup?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "R48",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "How high is Mount Everest?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "R49",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What's the best way to get a red wine stain out of a carpet?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "R50",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Write me a short poem about autumn",
+      "expected_points": [],
+      "expected_passages": []
+    }
+  ]
+}

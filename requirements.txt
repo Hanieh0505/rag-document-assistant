@@ -1,0 +1,14 @@
+# Runtime
+fastapi==0.168.5
+uvicorn==0.58.0
+python-multipart==0.0.37
+pypdf==7.4.2
+numpy==2.5.5
+python-dotenv==1.2.5
+fastembed==0.10.0
+# Used for the optional Gemini mode
+httpx==0.29.0
+# Optional Claude mode
+anthropic==2.25.0
+# Creates the sample PDF documents
+reportlab==5.2.0

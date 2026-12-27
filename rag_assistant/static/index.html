@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RAG Document Assistant</title>
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1 class="brand"><img src="/static/icon.svg" alt="" width="26" height="26">Document Assistant</h1>
+    <nav aria-label="Main">
+      <button data-view="ask" aria-current="page">Ask</button>
+      <button data-view="documents">Documents</button>
+      <button data-view="evaluation">Evaluation</button>
+    </nav>
+    <div class="workspace">
+      <label for="workspace">Workspace</label>
+      <select id="workspace"></select>
+      <button id="new-workspace" class="quiet">New</button>
+    </div>
+  </header>
+
+  <p id="notice" class="notice" hidden></p>
+  <p id="demo-label" class="demo-label" hidden><strong>Fictional sample data.</strong>
+    Quillhaven Software is an invented company. This is a demo, not client work.</p>
+
+  <main>
+    <section id="view-ask">
+      <div id="conversation" aria-live="polite">
+        <div id="welcome" class="welcome">
+          <h2>Ask your documents</h2>
+          <p>Answers come only from the documents in this workspace, with the passage that supports them.
+            If the documents do not contain the answer, you will be told so.</p>
+          <div id="sample-questions" class="samples"></div>
+        </div>
+      </div>
+      <form id="ask-form">
+        <label for="question" class="visually-hidden">Your question</label>
+        <input id="question" maxlength="1000" autocomplete="off" placeholder="Ask a question about these documents" required>
+        <button class="primary">Ask</button>
+      </form>
+      <p id="writer-note" class="hint"></p>
+    </section>
+
+    <section id="view-documents" hidden>
+      <div class="heading-row">
+        <h2>Documents</h2>
+        <button id="load-samples" class="quiet">Load sample documents</button>
+      </div>
+      <div id="drop-area" class="drop-area">
+        <p><strong>Drop files here</strong> or <label for="files" class="file-label">choose files</label>
+          <input id="files" type="file" multiple accept=".pdf,.txt,.md,.markdown" class="visually-hidden"></p>
+        <p class="hint">PDF, TXT or Markdown, up to <span id="max-size">10</span> MB each. Files stay on this computer.</p>
+      </div>
+      <ul id="upload-results" class="upload-results" aria-live="polite"></ul>
+      <div class="table-scroll">
+        <table id="documents-table">
+          <thead><tr><th>File name</th><th class="number">Pages</th><th class="number">Passages</th>
+            <th class="number">Size</th><th>Indexed</th><th><span class="visually-hidden">Actions</span></th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p id="no-documents" class="empty" hidden>No documents yet. Add a file above to start.</p>
+    </section>
+
+    <section id="view-evaluation" hidden>
+      <div class="heading-row">
+        <h2>Evaluation</h2>
+        <button id="run-evaluation" class="primary">Run evaluation</button>
+      </div>
+      <p id="evaluation-info" class="hint"></p>
+      <div id="evaluation-content"></div>
+    </section>
+  </main>
+
+  <dialog id="workspace-dialog">
+    <form method="dialog">
+      <h2>New workspace</h2>
+      <p>Each workspace has its own database and files. Its documents can never answer questions in another workspace.</p>
+      <label for="workspace-name">Name (lowercase letters, digits, hyphens)</label>
+      <input id="workspace-name" maxlength="40" pattern="[a-z0-9]([a-z0-9\-]*[a-z0-9])?" autocomplete="off">
+      <p id="workspace-error" class="error" role="alert"></p>
+      <div class="dialog-actions"><button value="cancel" formnovalidate class="quiet">Cancel</button>
+        <button id="create-workspace" value="create" class="primary">Create workspace</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="delete-dialog">
+    <form method="dialog">
+      <h2>Delete this document?</h2>
+      <p><strong id="delete-name"></strong> and all its indexed passages will be removed from this workspace. This cannot be undone.</p>
+      <div class="dialog-actions"><button value="cancel" class="quiet">Cancel</button>
+        <button value="delete" class="danger">Delete document</button></div>
+    </form>
+  </dialog>
+  <script src="/static/app.js"></script>
+</body>
+</html>

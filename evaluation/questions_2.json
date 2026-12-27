@@ -1,0 +1,496 @@
+{
+  "notice": "FICTIONAL SAMPLE DATA for the invented company Quillhaven Software.",
+  "how_to_read": "Blind held-out set, written separately from the tuning questions. expected_points: every inner list is one required point; any wording in that inner list counts. Empty lists mean the documents do not contain the answer. These questions were the held-out set of version 1. Their results were published, so they are development questions now.",
+  "questions": [
+    {
+      "id": "H01",
+      "category": "answerable",
+      "split": "dev",
+      "question": "How often are encryption keys rotated?",
+      "expected_points": [
+        [
+          "every 90 days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Encryption",
+          "text": "rotated every 90 days"
+        }
+      ]
+    },
+    {
+      "id": "H02",
+      "category": "answerable",
+      "split": "dev",
+      "question": "What are your support hours?",
+      "expected_points": [
+        [
+          "08:00 to 18:00"
+        ],
+        [
+          "Monday to Friday"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "Contacting Support",
+          "text": "08:00 to 18:00"
+        }
+      ]
+    },
+    {
+      "id": "H03",
+      "category": "answerable",
+      "split": "dev",
+      "question": "How many days do we have to pay an invoice by bank transfer?",
+      "expected_points": [
+        [
+          "21 days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Billing and Payment",
+          "text": "due within 21 days"
+        }
+      ]
+    },
+    {
+      "id": "H04",
+      "category": "answerable",
+      "split": "dev",
+      "question": "During a severity 1 incident, how often does the incident lead post updates?",
+      "expected_points": [
+        [
+          "every 30 minutes"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Severity 1 Incident Procedure",
+          "text": "every 30 minutes"
+        }
+      ]
+    },
+    {
+      "id": "H05",
+      "category": "answerable",
+      "split": "dev",
+      "question": "What file formats can I export my tickets in?",
+      "expected_points": [
+        [
+          "CSV"
+        ],
+        [
+          "JSON"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Data Retention",
+          "text": "export tickets as CSV or JSON"
+        }
+      ]
+    },
+    {
+      "id": "H06",
+      "category": "answerable",
+      "split": "dev",
+      "question": "Which channels does Quillhaven Desk support?",
+      "expected_points": [
+        [
+          "web chat"
+        ],
+        [
+          "contact forms"
+        ],
+        [
+          "phone calls"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "Which channels are supported?",
+          "text": "email, web chat, contact forms"
+        }
+      ]
+    },
+    {
+      "id": "H07",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "You billed me twice for the same thing! Will I get that back?",
+      "expected_points": [
+        [
+          "refunded in full"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Exceptions",
+          "text": "Duplicate charges are always refunded in full"
+        }
+      ]
+    },
+    {
+      "id": "H08",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "The guy who set up our account quit last month and nobody else is in charge of it now. How do we get it switched to me?",
+      "expected_points": [
+        [
+          "signed letter"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "Can I change the account owner?",
+          "text": "signed letter on company letterhead"
+        }
+      ]
+    },
+    {
+      "id": "H09",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "Can two of my night shift people just use the same username so we only pay for one seat?",
+      "expected_points": [
+        [
+          "share one agent login"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Acceptable Use",
+          "text": "share one agent login"
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "I got the email to set a new password this morning but the link is dead now, how long do those last?",
+      "expected_points": [
+        [
+          "45 minutes"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "How do I reset my password?",
+          "text": "valid for 45 minutes"
+        }
+      ]
+    },
+    {
+      "id": "H11",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "Someone on my team resigned. When do their logins get switched off?",
+      "expected_points": [
+        [
+          "last working day"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Access Reviews",
+          "text": "last working day"
+        }
+      ]
+    },
+    {
+      "id": "H12",
+      "category": "paraphrased",
+      "split": "dev",
+      "question": "if your service is down for ages do we get something knocked off the bill?",
+      "expected_points": [
+        [
+          "10%"
+        ],
+        [
+          "25%"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "SERVICE CREDITS",
+          "text": "credit of 10% of the monthly fee"
+        }
+      ]
+    },
+    {
+      "id": "H13",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "Which TLS version do you use for data in transit?",
+      "expected_points": [
+        [
+          "TLS 1.3"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Encryption",
+          "text": "TLS 1.3"
+        }
+      ]
+    },
+    {
+      "id": "H14",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "Who opens the #incident-room channel?",
+      "expected_points": [
+        [
+          "on-call engineer"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Severity 1 Incident Procedure",
+          "text": "opens the #incident-room channel"
+        }
+      ]
+    },
+    {
+      "id": "H15",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "Severity 2 definition",
+      "expected_points": [
+        [
+          "major feature is broken"
+        ],
+        [
+          "no workaround"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "SEVERITY LEVELS",
+          "text": "Severity 2 means a major feature is broken"
+        }
+      ]
+    },
+    {
+      "id": "H16",
+      "category": "exact_term",
+      "split": "dev",
+      "question": "Can I hook up an IMAP mailbox?",
+      "expected_points": [
+        [
+          "IMAP"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "How do I connect a mailbox?",
+          "text": "or IMAP"
+        }
+      ]
+    },
+    {
+      "id": "H17",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "How much storage comes with Scale, and can we have our data kept outside Germany?",
+      "expected_points": [
+        [
+          "1 TB"
+        ],
+        [
+          "Toronto"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Plans",
+          "text": "1 TB"
+        },
+        {
+          "document": "security_overview.md",
+          "section": "Data Location",
+          "text": "storage in Toronto, Canada"
+        }
+      ]
+    },
+    {
+      "id": "H18",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "Are monthly plans refundable, and once a refund is approved how long does finance take to send the money?",
+      "expected_points": [
+        [
+          "not refundable"
+        ],
+        [
+          "7 business days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Monthly subscriptions",
+          "text": "not refundable once a billing period has started"
+        },
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Refund Approval Procedure",
+          "text": "within 7 business days"
+        }
+      ]
+    },
+    {
+      "id": "H19",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "What does Starter cost per month and how many API requests per minute do I get with it?",
+      "expected_points": [
+        [
+          "$19"
+        ],
+        [
+          "120 requests"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Plans",
+          "text": "Starter"
+        },
+        {
+          "document": "product_policy.md",
+          "section": "API Limits",
+          "text": "120 requests per minute on Starter"
+        }
+      ]
+    },
+    {
+      "id": "H20",
+      "category": "multi_document",
+      "split": "dev",
+      "question": "How far in advance do we warn customers about planned maintenance, and how quickly must the status page be updated in a severity 1 incident?",
+      "expected_points": [
+        [
+          "5 days"
+        ],
+        [
+          "15 minutes"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "PLANNED MAINTENANCE",
+          "text": "at least 5 days before planned maintenance"
+        },
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Severity 1 Incident Procedure",
+          "text": "within 15 minutes"
+        }
+      ]
+    },
+    {
+      "id": "H21",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Do you have a discount for startups?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "H22",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Which company carries out your yearly penetration test?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "H23",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Can I import my old tickets from Zendesk?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "H24",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What do calls cost per minute with the Voice add-on?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "H25",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Which form do I use to claim travel expenses?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "H26",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "How do I merge two tickets from the same customer?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "H27",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What languages does your support team speak?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "H28",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "Can you give me a good banana bread recipe?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "H29",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "What's the weather going to be like in Frankfurt tomorrow?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "H30",
+      "category": "unanswerable",
+      "split": "dev",
+      "question": "who won the last football world cup",
+      "expected_points": [],
+      "expected_passages": []
+    }
+  ]
+}

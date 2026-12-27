@@ -1,0 +1,913 @@
+{
+  "notice": "FICTIONAL SAMPLE DATA for the invented company Quillhaven Software.",
+  "how_to_read": "Third blind held-out set, written separately from the tuning questions. expected_points: every inner list is one required point; any wording in that inner list counts. Empty lists mean the documents do not contain the answer.",
+  "questions": [
+    {
+      "id": "S01",
+      "category": "answerable",
+      "split": "holdout",
+      "question": "What happens to my account when the free trial runs out and I have not picked a paid plan?",
+      "expected_points": [
+        [
+          "read-only",
+          "read only"
+        ],
+        [
+          "deleted",
+          "deletion"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Free Trial",
+          "text": "the account becomes read-only for 30 days"
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "category": "answerable",
+      "split": "holdout",
+      "question": "How much does the guided setup service cost?",
+      "expected_points": [
+        [
+          "$1,200",
+          "$1200",
+          "1,200"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Implementation Service",
+          "text": "The optional guided setup costs $1,200"
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "category": "answerable",
+      "split": "holdout",
+      "question": "How often are the encryption keys rotated?",
+      "expected_points": [
+        [
+          "90 days",
+          "90-day",
+          "ninety days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Encryption",
+          "text": "Encryption keys are rotated every 90 days"
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "category": "answerable",
+      "split": "holdout",
+      "question": "On which day and at what time does planned maintenance take place?",
+      "expected_points": [
+        [
+          "Sunday"
+        ],
+        [
+          "02:00",
+          "2:00",
+          "2 am",
+          "2 a.m."
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "PLANNED MAINTENANCE",
+          "text": "Sundays between 02:00 and 05:00"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "category": "answerable",
+      "split": "holdout",
+      "question": "Which phone operating system versions does the mobile app need?",
+      "expected_points": [
+        [
+          "iOS 17"
+        ],
+        [
+          "Android 13"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "Mobile App",
+          "text": "iOS 17 or later and Android 13 or later"
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "category": "answerable",
+      "split": "holdout",
+      "question": "How many days of training do new support agents complete before they answer customers?",
+      "expected_points": [
+        [
+          "5 days",
+          "five days",
+          "5-day",
+          "five-day"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "New Agent Onboarding",
+          "text": "New support agents complete 5 days of training"
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "category": "answerable",
+      "split": "holdout",
+      "question": "What is the price of the Voice add-on?",
+      "expected_points": [
+        [
+          "$12"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Add-ons",
+          "text": "$12 per agent per month"
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "category": "answerable",
+      "split": "holdout",
+      "question": "Once a data breach has been confirmed, how soon are affected customers notified?",
+      "expected_points": [
+        [
+          "48 hours",
+          "48-hour",
+          "forty-eight hours",
+          "two days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Data Breach Procedure",
+          "text": "within 48 hours of confirmation"
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "category": "answerable",
+      "split": "holdout",
+      "question": "What is the first response target for a severity 2 problem on the Growth plan?",
+      "expected_points": [
+        [
+          "8 business hours",
+          "eight business hours"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "FIRST RESPONSE TIMES",
+          "text": "8 business hours on Growth"
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "category": "paraphrased",
+      "split": "holdout",
+      "question": "I paid for a whole year up front three weeks ago and it's just not for us. Can I get my money back?",
+      "expected_points": [
+        [
+          "in full",
+          "full refund",
+          "fully refund"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Annual subscriptions",
+          "text": "refunded in full within 30 days of the purchase date"
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "category": "paraphrased",
+      "split": "holdout",
+      "question": "you took the same payment from my card twice last spring, will i get that back?",
+      "expected_points": [
+        [
+          "refunded in full",
+          "in full",
+          "full refund",
+          "fully refund"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Exceptions",
+          "text": "Duplicate charges are always refunded in full"
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "category": "paraphrased",
+      "split": "holdout",
+      "question": "I typed my login wrong a bunch of times and now it won't let me in. How long till I can try again?",
+      "expected_points": [
+        [
+          "20 minutes",
+          "twenty minutes",
+          "20-minute"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "Why is my account locked?",
+          "text": "It unlocks automatically after 20 minutes"
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "category": "paraphrased",
+      "split": "holdout",
+      "question": "The guy who set everything up for us quit and nobody can reach him. What do you need from us to put somebody else in charge?",
+      "expected_points": [
+        [
+          "signed letter",
+          "letterhead"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "Can I change the account owner?",
+          "text": "signed letter on company letterhead"
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "category": "paraphrased",
+      "split": "holdout",
+      "question": "Can we force everybody on our team to confirm their logins with a second step?",
+      "expected_points": [
+        [
+          "mandatory",
+          "Settings > Security",
+          "be required for all agents",
+          "require it for all agents",
+          "enforce"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Two-Factor Authentication",
+          "text": "make it mandatory for all agents"
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "category": "paraphrased",
+      "split": "holdout",
+      "question": "We started out on the German servers. Could we move our stuff over to Canada next year?",
+      "expected_points": [
+        [
+          "cannot be changed",
+          "can't be changed",
+          "can not be changed",
+          "cannot change",
+          "can't change",
+          "not be changed",
+          "cannot be moved",
+          "cannot move",
+          "can't move",
+          "not possible to change"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Data Location",
+          "text": "The storage region cannot be changed later"
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "category": "paraphrased",
+      "split": "holdout",
+      "question": "my card got declined this month, how many more goes do you give it before we're shut off?",
+      "expected_points": [
+        [
+          "3, 7 and 10",
+          "3, 7, and 10",
+          "third retry",
+          "three retries",
+          "3 retries",
+          "three times",
+          "3 times",
+          "three more",
+          "three attempts",
+          "retries three"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Billing and Payment",
+          "text": "the system retries after 3, 7 and 10 days"
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "category": "paraphrased",
+      "split": "holdout",
+      "question": "We're a small charity on a tight budget. Do you do anything cheaper for people like us?",
+      "expected_points": [
+        [
+          "25%",
+          "25 percent",
+          "25 per cent"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Discounts",
+          "text": "25% off any annual plan"
+        }
+      ]
+    },
+    {
+      "id": "S18",
+      "category": "paraphrased",
+      "split": "holdout",
+      "question": "If we switch to a smaller package halfway through the month, when does that kick in?",
+      "expected_points": [
+        [
+          "next renewal",
+          "renewal date"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Changing Plans",
+          "text": "Downgrades take effect at the next renewal date"
+        }
+      ]
+    },
+    {
+      "id": "S19",
+      "category": "paraphrased",
+      "split": "holdout",
+      "question": "How much warning do we get before you take the thing offline for scheduled work?",
+      "expected_points": [
+        [
+          "5 days",
+          "five days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "PLANNED MAINTENANCE",
+          "text": "at least 5 days before planned maintenance"
+        }
+      ]
+    },
+    {
+      "id": "S20",
+      "category": "paraphrased",
+      "split": "holdout",
+      "question": "Your site was down way too much last month. How long do I have to ask for some money off?",
+      "expected_points": [
+        [
+          "30 days",
+          "thirty days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "SERVICE CREDITS",
+          "text": "within 30 days of the end of the affected month"
+        }
+      ]
+    },
+    {
+      "id": "S21",
+      "category": "paraphrased",
+      "split": "holdout",
+      "question": "I think somebody may have stolen client info. Who at our company do I ring?",
+      "expected_points": [
+        [
+          "security lead"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Escalation Contacts",
+          "text": "Security lead"
+        }
+      ]
+    },
+    {
+      "id": "S22",
+      "category": "paraphrased",
+      "split": "holdout",
+      "question": "Just joined and I need a computer. What do I fill in and how long is the wait?",
+      "expected_points": [
+        [
+          "IT-034"
+        ],
+        [
+          "4 business days",
+          "four business days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "New Agent Onboarding",
+          "text": "Laptop requests use form IT-034"
+        }
+      ]
+    },
+    {
+      "id": "S23",
+      "category": "paraphrased",
+      "split": "holdout",
+      "question": "Two of my colleagues work different shifts. Is it ok if they both use the same username?",
+      "expected_points": [
+        [
+          "share one agent login",
+          "must not share",
+          "cannot share",
+          "can't share",
+          "may not share",
+          "not allowed",
+          "not permitted",
+          "prohibit",
+          "must not use",
+          "sharing one agent login"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Acceptable Use",
+          "text": "share one agent login between several people"
+        }
+      ]
+    },
+    {
+      "id": "S24",
+      "category": "exact_term",
+      "split": "holdout",
+      "question": "What should I do when I see QH-507?",
+      "expected_points": [
+        [
+          "reconnect the mailbox",
+          "reconnect your mailbox",
+          "reconnect it",
+          "reconnecting"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "Error Codes",
+          "text": "Reconnect the mailbox"
+        }
+      ]
+    },
+    {
+      "id": "S25",
+      "category": "exact_term",
+      "split": "holdout",
+      "question": "What is form FIN-207 for?",
+      "expected_points": [
+        [
+          "refund request",
+          "request a refund",
+          "refund"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Refund Approval Procedure",
+          "text": "form FIN-207"
+        }
+      ]
+    },
+    {
+      "id": "S26",
+      "category": "exact_term",
+      "split": "holdout",
+      "question": "When is form OPS-112 used?",
+      "expected_points": [
+        [
+          "review meeting",
+          "incident review"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Severity 1 Incident Procedure",
+          "text": "form OPS-112"
+        }
+      ]
+    },
+    {
+      "id": "S27",
+      "category": "exact_term",
+      "split": "holdout",
+      "question": "QH-413 meaning",
+      "expected_points": [
+        [
+          "25 MB",
+          "25MB"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "support_faq.md",
+          "section": "Error Codes",
+          "text": "The attachment is larger than 25 MB"
+        }
+      ]
+    },
+    {
+      "id": "S28",
+      "category": "exact_term",
+      "split": "holdout",
+      "question": "What is TLS 1.3 used for in Quillhaven Desk?",
+      "expected_points": [
+        [
+          "in transit"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "security_overview.md",
+          "section": "Encryption",
+          "text": "in transit with TLS 1.3"
+        }
+      ]
+    },
+    {
+      "id": "S29",
+      "category": "exact_term",
+      "split": "holdout",
+      "question": "Sandbox account: what is the price?",
+      "expected_points": [
+        [
+          "$60"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Add-ons",
+          "text": "$60 per month"
+        }
+      ]
+    },
+    {
+      "id": "S30",
+      "category": "multi_document",
+      "split": "holdout",
+      "question": "We are on Growth. What does adding single sign-on cost, and which standard does it work through?",
+      "expected_points": [
+        [
+          "$150"
+        ],
+        [
+          "SAML"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Add-ons",
+          "text": "$150 per month per account"
+        },
+        {
+          "document": "security_overview.md",
+          "section": "Single Sign-On",
+          "text": "Single sign-on through SAML 2.0"
+        }
+      ]
+    },
+    {
+      "id": "S31",
+      "category": "multi_document",
+      "split": "holdout",
+      "question": "How many API requests per minute does Starter allow, and how long should I wait before retrying after a QH-429 error?",
+      "expected_points": [
+        [
+          "120 requests",
+          "120 API requests",
+          "120 per minute",
+          "120/minute"
+        ],
+        [
+          "60 seconds",
+          "sixty seconds",
+          "one minute",
+          "1 minute"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "API Limits",
+          "text": "120 requests per minute on Starter"
+        },
+        {
+          "document": "support_faq.md",
+          "section": "Error Codes",
+          "text": "Wait 60 seconds and retry with backoff"
+        }
+      ]
+    },
+    {
+      "id": "S32",
+      "category": "multi_document",
+      "split": "holdout",
+      "question": "During a severity 1 incident, how fast should a Growth customer get a first response, and how soon must the incident lead put out a status page update?",
+      "expected_points": [
+        [
+          "4 hours",
+          "four hours"
+        ],
+        [
+          "15 minutes",
+          "fifteen minutes"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "service_level_agreement.txt",
+          "section": "FIRST RESPONSE TIMES",
+          "text": "4 hours on Growth"
+        },
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Severity 1 Incident Procedure",
+          "text": "status page update within 15 minutes"
+        }
+      ]
+    },
+    {
+      "id": "S33",
+      "category": "multi_document",
+      "split": "holdout",
+      "question": "A customer bought an annual subscription and wants $800 back. Up to how long after purchase is that allowed, and who has to approve it on our side?",
+      "expected_points": [
+        [
+          "30 days",
+          "thirty days"
+        ],
+        [
+          "finance manager"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Annual subscriptions",
+          "text": "within 30 days of the purchase date"
+        },
+        {
+          "document": "internal_procedures.pdf",
+          "section": "Refund Approval Procedure",
+          "text": "The finance manager approves refunds above $500"
+        }
+      ]
+    },
+    {
+      "id": "S34",
+      "category": "multi_document",
+      "split": "holdout",
+      "question": "What is the monthly price per agent of the Scale plan, and which location outside Germany can its customers pick for their data?",
+      "expected_points": [
+        [
+          "$89"
+        ],
+        [
+          "Toronto"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Plans",
+          "text": "$89"
+        },
+        {
+          "document": "security_overview.md",
+          "section": "Data Location",
+          "text": "Scale customers can choose storage in Toronto, Canada"
+        }
+      ]
+    },
+    {
+      "id": "S35",
+      "category": "multi_document",
+      "split": "holdout",
+      "question": "What does Growth cost per agent if we pay monthly, and what uptime are we promised on it?",
+      "expected_points": [
+        [
+          "$49"
+        ],
+        [
+          "99.9%"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "pricing_guide_2026.pdf",
+          "section": "Plans",
+          "text": "$49"
+        },
+        {
+          "document": "service_level_agreement.txt",
+          "section": "UPTIME COMMITMENT",
+          "text": "99.9% monthly uptime for the Growth plan"
+        }
+      ]
+    },
+    {
+      "id": "S36",
+      "category": "multi_document",
+      "split": "holdout",
+      "question": "After we cancel, how long do you hold on to call recordings, and how long are backups kept in general?",
+      "expected_points": [
+        [
+          "15 days",
+          "fifteen days"
+        ],
+        [
+          "35 days",
+          "thirty-five days"
+        ]
+      ],
+      "expected_passages": [
+        {
+          "document": "product_policy.md",
+          "section": "Data Retention",
+          "text": "15 days"
+        },
+        {
+          "document": "security_overview.md",
+          "section": "Backups",
+          "text": "are kept for 35 days"
+        }
+      ]
+    },
+    {
+      "id": "S37",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "Can new tickets be posted automatically to our Slack workspace?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "S38",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "Can agents write replies in the mobile app while they have no internet connection?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "S39",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "Can customers rate the answer they received once a ticket is closed?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "S40",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "What late fee is charged if we pay a bank transfer invoice after its due date?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "S41",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "Which languages can your support team answer in?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "S42",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "With the Voice add-on, how much do calls to other countries cost per minute?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "S43",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "we're closed over the summer, can i put my subscription on hold for two months instead of cancelling?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "S44",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "How many days of paid holiday does a new support agent get?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "S45",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "What is the name of the company that carries out the yearly penetration test?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "S46",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "What is the minimum length for a new password?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "S47",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "What uptime did the service actually reach last year?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "S48",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "Will we get a warning email when our storage is almost full?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "S49",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "How often do experienced support agents have to repeat their training?",
+      "expected_points": [],
+      "expected_passages": []
+    },
+    {
+      "id": "S50",
+      "category": "unanswerable",
+      "split": "holdout",
+      "question": "Are the training sessions in the guided setup held at our office or online?",
+      "expected_points": [],
+      "expected_passages": []
+    }
+  ]
+}
